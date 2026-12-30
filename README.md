@@ -1,4 +1,4 @@
-# Deye HMI — Interfață română v52 (GD32F427)
+# Deye HMI — Interfață română v52 (GD32F4xx)
 
 Interfață grafică nouă, în limba română cu diacritice, integrată în firmware-ul
 original al displayului HMI Deye (GD32F427, 480×320), pe date reale ale
